@@ -121,7 +121,7 @@ This is intended to bootstrap a list of NTP servers with NTS support given that 
 |ohio.time.system76.com|2|US|System76||
 |oregon.time.system76.com|2|US|System76||
 |virginia.time.system76.com|2|US|System76||
-|quicktime.quickok.net|1|US|QuickOK|GNSS (Meinberg), IPv4|
+|quicktime.quickok.net|1|US|QuickOK|GNSS (Meinberg), IPv4 and IPv6|
 |[stratum1.time.cifelli.xyz](https://stratum1.time.cifelli.xyz)|1|US|Mike Cifelli||
 |[time.cifelli.xyz](https://time.cifelli.xyz)|2|US|Mike Cifelli||
 |[time.txryan.com](https://time.txryan.com)|2|US|Tanner Ryan||
